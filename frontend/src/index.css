@@ -1,4 +1,6 @@
 @import 'tailwindcss';
+/* The other designs (Aurora, Pop) use their own plain CSS; keep them out of this stylesheet. */
+@source not '../designs';
 
 @theme {
   --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
