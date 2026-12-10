@@ -3,16 +3,15 @@
 
 export const profile = {
   name: 'Avijit Biswas',
-  headline: 'Competitive Programmer · Full-Stack Developer · AI/ML',
+  headline: 'AI Engineer · Full-Stack Developer · Competitive Programmer',
   tagline:
-    'M.Tech in Data Science & AI at IIT Madras. I build production apps, RAG systems and automation tooling — and I have solved 4,000+ algorithmic problems along the way.',
+    'I build agentic AI learning systems, production apps, and RAG platforms — and have solved 4,000+ algorithmic problems.',
   location: 'India',
-  // Optional: fill these in to show them on the site (left empty = hidden).
-  email: '',
+  email: 'avijitbiswas2383@gmail.com',
   resumeUrl: '',
   socials: {
     github: 'https://github.com/BiswasAvijit',
-    linkedin: '',
+    linkedin: 'https://in.linkedin.com/in/avijit-biswas-9489b725b',
   },
 
   stats: [
@@ -23,13 +22,6 @@ export const profile = {
   ],
 
   education: [
-    {
-      school: 'Indian Institute of Technology, Madras',
-      short: 'IIT Madras',
-      degree: 'Master of Technology (M.Tech)',
-      field: 'Data Science and Artificial Intelligence (DSAI)',
-      period: '2026 – Present',
-    },
     {
       school: 'Indian Institute of Information Technology, Jabalpur',
       short: 'IIIT Jabalpur',
@@ -48,10 +40,26 @@ export const profile = {
         'Integrated AI/ML-assisted automation into Cisco IOS XR workflows to improve build efficiency and system reliability.',
         'Developed Python scripts for log analysis, data preprocessing, and engineering task automation.',
         'Applied intelligent log analysis to identify recurring errors and accelerate root cause analysis.',
+        'Optimized C code and build configurations to streamline software integration.',
         'Troubleshot firmware upgrade issues through log analysis and debugging techniques.',
         'Automated validation workflows to improve software quality and firmware integration reliability.',
       ],
-      tags: ['Python', 'AI/ML', 'IOS XR', 'Log Analysis', 'Automation'],
+      tags: ['Python', 'C', 'AI/ML', 'IOS XR', 'Log Analysis', 'Automation'],
+    },
+    {
+      role: 'AI Engineer — Product Development',
+      org: 'Robokidz',
+      type: 'Internship',
+      points: [
+        'Architected a multimodal AI teaching system combining computer vision, LLMs, persistent memory, and adaptive decisions for personalized learning.',
+        'Built real-time affect recognition with Vision Transformers, CNNs, and temporal modeling to identify student engagement and confusion.',
+        'Generated contextual teaching interventions from emotional signals, lesson state, and historical interactions.',
+        'Developed event-based mood tracking and LangGraph RAG workflows for long-term memory and context-aware responses.',
+        'Designed an adaptive intervention policy using confidence thresholds, cooldowns, and contextual bandits.',
+        'Benchmarked open-weight LLMs on local GPUs and compared RAG personalization with no-memory and LoRA approaches.',
+        'Integrated text-to-speech and an animated avatar for real-time conversational teaching while optimizing response latency.',
+      ],
+      tags: ['Agentic AI', 'Computer Vision', 'LLMs', 'LangGraph', 'RAG', 'LoRA'],
     },
     {
       role: 'Research Intern — Hardware Security',
@@ -71,10 +79,12 @@ export const profile = {
     {
       name: 'NextJobSeeker',
       summary:
-        'A job search app published on the Google Play Store and Apple App Store.',
+        'A full-stack job search app published on the Google Play Store and Apple App Store, with AI-powered job recommendations.',
       points: [
-        'Developed secure REST APIs for jobs, companies, favorites, feedback, and user account management.',
-        'Integrated MongoDB storage, Firebase authentication, AWS backend support, and push notifications.',
+        'Built secure REST APIs for jobs, companies, favorites, feedback, and account management.',
+        'Designed AI job matching based on user skills, profiles, and job requirements.',
+        'Optimized MongoDB models and queries for listings, profiles, applications, and recommendations.',
+        'Integrated Firebase Authentication, AWS backend services, and Firebase Cloud Messaging for job alerts.',
       ],
       tags: ['React Native', 'Node.js', 'MongoDB', 'Firebase', 'AWS'],
       links: [
@@ -89,9 +99,10 @@ export const profile = {
       summary:
         'A full-stack Retrieval-Augmented Generation (RAG) system that indexes blog articles and YouTube transcripts for semantic search with precise timestamp retrieval.',
       points: [
-        'Automated ingestion, chunking and vector embedding of multi-format content with Vercel Workflows.',
-        'Neon (Postgres) + Drizzle ORM for high-dimensional embeddings and similarity-based search.',
-        'Production-grade lifecycle with AI code reviews (CodeRabbit) and strict GitHub branch protection.',
+        'Built asynchronous Vercel Workflows for extraction, chunking, embedding, and vector indexing.',
+        'Used Neon PostgreSQL and Drizzle ORM to store embeddings and support similarity-based retrieval.',
+        'Designed retrieval workflows for relevant context across large unstructured collections.',
+        'Added CodeRabbit reviews and GitHub branch protection for reliable development.',
       ],
       tags: ['RAG', 'Vector Search', 'Neon Postgres', 'Drizzle ORM', 'Vercel Workflows'],
       links: [{ label: 'GitHub', url: 'https://github.com/BiswasAvijit/YtHelper' }],
@@ -185,15 +196,15 @@ export const profile = {
     },
     {
       group: 'Databases',
-      items: ['MongoDB', 'MySQL', 'NoSQL', 'PostgreSQL'],
+      items: ['MongoDB', 'MySQL', 'NoSQL', 'PostgreSQL', 'Neon', 'Drizzle ORM'],
     },
     {
       group: 'AI / ML',
-      items: ['Machine Learning', 'Deep Learning', 'RAG', 'Vector Search'],
+      items: ['Machine Learning', 'Computer Vision', 'LLMs', 'LangChain', 'LangGraph', 'RAG', 'LoRA', 'Vector Search'],
     },
     {
       group: 'Cloud & DevOps',
-      items: ['AWS', 'Docker', 'Linux', 'Git', 'GitHub'],
+      items: ['AWS', 'Cloud', 'Linux', 'Git', 'GitHub', 'Vercel Workflows'],
     },
     {
       group: 'Core CS',

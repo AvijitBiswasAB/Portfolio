@@ -202,7 +202,6 @@ function App() {
                 <h3>{e.school}</h3>
                 <p>{e.degree}</p>
                 <p className="au-muted">{e.field}</p>
-                {i === 0 && <span className="au-chip au-chip-live">Current</span>}
               </article>
             ))}
           </div>
